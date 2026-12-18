@@ -19,7 +19,7 @@ If you stopped on a question, it's probably one of these: which software we conn
 If you'd rather ask a person, book a 15-minute call with [founder name]: [call link]
 
 [Finish getting started]
-`[OFFER PENDING]` price, setup fee, and guarantee line, once `../ops/decisions.md` marks the offer DECIDED.
+$149 a month for each location on Google, or $1,490 for the year paid up front. The one-time $297 setup fee is waived when you sign up on this page. No long contract. `[OFFER PENDING]` for the guarantee line, once `../ops/decisions.md` marks it DECIDED.
 
 [Founder name], Rempo
 [unsubscribe]

@@ -31,6 +31,12 @@ Default disposition is NOISE. Triage runs weekly on Monday. A WATCH item that ha
 
 The first entries were captured during the build (2026-10-19) from the research and the founder's materials. Each records the event date in its context line.
 
+### 2026-12-18 | STATUS | The founder's VSL states the prices, and the founder decides they stay
+**Verbatim:** "It's $149 for each location you have on Google. There's a one-time setup fee of $297, which will be waived if you sign up on this page. Or you can pay for the year upfront. That's $1,490, so basically it's 10 months' price for 12." "And if you'd like to see our work before you pay monthly, there's a one-time option of $197. We spend two weeks on your Google Business Profile." "No long contract." (The Rempo VSL, 7:39 to 9:24.) The founder: "Make a rule that the new pricing is the one that stays."
+**Context:** Event 2026-12-18. The VSL is live on the landing page and the Meta ads pages; the prices on its cards match the words. The founder also dropped Engine software, the run-it-yourself plan of the gtm-builder offer ladder, and had the setup fee waived for every online signup.
+**Disposition:** AMEND
+**Routed to:** `rules/feature-status.md`, the master context (version 1.1), `ops/decisions.md`, `ops/copy-bank.md`, `rules/do-not-say.md`, `reference/` (pricing, offer architecture, objections, positioning verdict, compliance, battlecards, experiment), `templates/`, `examples/`, `adapters/`.
+
 ### 2026-10-19 | STATUS | Production: the Phase 9 live test (abandoned checkout email 1)
 **Verbatim:** First draft line: "Most owners ask us the same few questions." Rewritten: "If you stopped on a question, it's probably one of these."
 **Context:** One real asset produced using only the brain, then run through `ops/QA-checklist.md`. The brain lacked an abandoned-checkout template and the product requirement for email consent at checkout; the draft's first pass invented a customer history.

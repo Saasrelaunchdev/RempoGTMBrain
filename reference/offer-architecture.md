@@ -2,20 +2,21 @@
 
 Load for: what is offered when, to whom, in which layer, and when a held product item may be sold. Distills: Phase 11, `dashboards/11-offer-architecture.md`, with prices from Phase 9.
 
-Service in front, product behind, one funnel. Prices below are the Run 2 recommendation: PLANNED until [`ops/decisions.md`](../ops/decisions.md) marks the offer DECIDED. Today's live prices: [pricing and packaging](pricing-and-packaging.md).
+Service in front, product behind, one funnel. The plan's prices are DECIDED (founder, 2026-12-18: the VSL's, [`ops/decisions.md`](../ops/decisions.md)); the add-on prices are the Run 2 recommendation, PLANNED. Detail: [pricing and packaging](pricing-and-packaging.md).
 
 ## The ladder
 
-| Step | Offer | Layer | When it is offered | Who delivers | Price (PLANNED) |
+| Step | Offer | Layer | When it is offered | Who delivers | Price |
 |---|---|---|---|---|---|
 | 0 | Review Engine Scorecard and Gap Report | Free | Ads, VSL page exit, search | Automated; assistant for the report | Free, with opt-in |
-| 1 | Review Engine | Service | VSL page, checkout | Rempo's team | $197/location/month plus $299 setup |
-| 2 | GBP Tune-Up | Service | Order bump at checkout | Assistant | $197 one-time |
-| 3 | GBP Upkeep | Service | One-click upsell after payment | Automated, checked by the assistant | $97/location/month |
+| 1 | Review Engine (Done For You), the one plan | Service | VSL page, checkout | Rempo's team | $149/location/month, or $1,490 a year; the $297 setup waived on the page (DECIDED) |
+| 1b | Google Profile Jumpstart | Service | The VSL's "Want to see our work first?", on the call | Rempo's team | $197 once, two weeks (DECIDED) |
+| 2 | GBP Tune-Up | Service | Order bump at checkout | Assistant | $197 one-time (PLANNED) |
+| 3 | GBP Upkeep | Service | One-click upsell after payment | Automated, checked by the assistant | $97/location/month (PLANNED) |
 | 4 | Website | Service | 30-day review call, after a site check | Assistant (WordPress template) | $1,497 plus $49/month |
 | 5 | AI voice receptionist | Product | 30-day review or later, when call data shows missed calls | Set up by Rempo, runs as software | $97/month, setup `{TBD}` |
 | 6 | Other product add-ons (inbox, booking, chat, pipeline, reactivation, referrals, listings) | Product | Only under the release rule | Set up by Rempo, run as software | Priced when first released |
-| 7 | Annual plan | Terms | Month 3 | Billing | Two months free, setup credited |
+| 7 | Annual plan | Terms | Checkout, and month 3 | Billing | $1,490 a year, 10 months' price for 12 (DECIDED) |
 | Anchor | Three or more locations, or custom | Service and product | "Book a call" bumper | The founder | Quoted per location |
 
 Every step reaches the same buyer through the same funnel: the same ads, the same VSL, the same onboarding call, the same 30-day review. Nothing in the product layer has its own trial, landing page, or ICP.

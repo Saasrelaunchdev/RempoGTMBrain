@@ -30,9 +30,9 @@ The founder's preferred path: "Ad, Landing page, Subscribe, Book onboarding, Set
 
 Done for you leads; every job asked, every review answered proves it; the personalized request is the picture; the frictionless purchase is the motion; ranking is never a lead. Detail: [positioning](positioning.md).
 
-## Fork 5. Price at $97 to $149? Settled: no, for the done-for-you offer
+## Fork 5. Price at $97 to $149? Settled by the founder: $149 (2026-12-18)
 
-The founder first considered $97 to $149/month. At the $350 working CAC, months of subscription revenue to recover it: $97 gives 3.6, $149 gives 2.3, $197 gives 1.8. Setup labor and the onboarding call cost the same at any price, and at $97 to $149 Rempo would sit at NiceJob's price ($75 to $125) while doing the work. A lower entry, if ever needed, is a different product (software the owner runs), sold later through the release rule.
+Run 2 had recommended $197. The founder decided $149 a month per location, stated in the VSL with $1,490 for the year and the $297 setup fee waived on the page; these are the prices that stay ([`ops/decisions.md`](../ops/decisions.md)). At the $350 working CAC, revenue recovers it in about 2.3 months. Setup labor and the onboarding call cost the same at any price, so at $149 the delivery hours are the lever. No software plan the owner runs sits below it: Engine software is dropped.
 
 ## Fork 6. Free trial or paid start? OPEN
 

@@ -4,7 +4,7 @@ Load for: budget questions, weekly reporting, gate reviews at days 30, 60, 90, a
 
 ## What it has to prove
 
-1. Home-service owners buy a done-for-you review service from a VSL page without a call, at $197 a month plus setup.
+1. Home-service owners buy a done-for-you review service from a VSL page without a call, at $149 a month per location, the setup fee waived on the page (the decided price, 2026-12-18).
 2. What a paying customer costs, against the $350 working CAC.
 3. Which hook leads: done for you, the personalized request, or every review answered.
 4. How much the bumpers carry: purchases via a call or the scorecard rather than straight from the page.

@@ -11,7 +11,7 @@ That switch sends a request when a job closes, and that's useful. Someone at you
 NiceJob is a good tool, and it's cheaper. You run it. Rempo is a service that runs it for you: setup, requests, replies, reporting. If you'd rather run it yourself, a tool is the right call.
 
 ## "What's the setup fee for?"
-Our team connects your job software and Google profile, writes your messages, builds your request image with your team photo, and registers your texting number. It's real work done once. (Today's live fee: $299 on Starter. The refund-if-late guarantee is PLANNED; do not offer it until DECIDED.)
+Our team connects your job software and Google profile, writes your messages, builds your request image with your team photo, and registers your texting number. It's real work done once, and it's $297, waived when you sign up on the page. (DECIDED, 2026-12-18. The refund-if-late guarantee is PLANNED; do not offer it until DECIDED.)
 
 ## "Will texts annoy my customers?"
 Each customer gets one request after their job and one reminder. That's it. Texts go only to customers who gave their number with consent (wording `{TBD}` with counsel), and texting rules require an opt-out in every text.
@@ -26,7 +26,7 @@ No. We don't remove reviews. You get an alert the day a negative review posts, a
 Usually the tool was switched on once and nobody owned it, or the messages read like software. We run it every month and you see the work in the report. If the issue was something else, tell us on a 15-minute call and we'll be straight about whether we fit.
 
 ## "I don't want a contract."
-Today's terms are on the live page. Month-to-month terms are part of the PLANNED offer: say "month to month" only once the decision log marks it DECIDED.
+There isn't one. No long contract: it renews each month until you cancel, online or by email, and the service runs to the end of the month you paid for. (DECIDED, 2026-12-18, the VSL. Say "no long contract", never "month to month".)
 
 ## "Is this allowed by Google?"
 Yes, the way we do it. Every customer gets the same honest request. We never filter out unhappy customers, never offer anything for a review, never ask customers to mention a technician or suggest what to write. Those are Google's rules, including the ones added in April 2026, and the FTC's.

@@ -12,7 +12,8 @@ last_reviewed: 2026-10-19
 | "Personalized requests get more reviews", any lift figure | "Your customer gets a request with your team's photo and their first name, not a generic text." |
 | Any customer count, result, testimonial, quote, logo, case study | `[PROOF POINT NEEDED]`. The proof set is empty. |
 | A statistic with no source | The same statistic with its source in the sentence, or cut it. |
-| Run 2 prices, the paid start, or the 7-day guarantee as live | Omit, or label the draft `[OFFER PENDING]` until `ops/decisions.md` marks the offer DECIDED. |
+| Any price other than the decided ones (the old Starter/Growth/Pro page, Run 2's $197 plus $299 setup, Engine software) | The decided prices (founder, 2026-12-18), as the offer line: "$149 a month for each location on Google, or $1,490 for the year paid up front. The one-time $297 setup fee is waived when you sign up on this page. No long contract." |
+| The 7-day guarantee as live | Omit, or label the draft `[OFFER PENDING]` until `ops/decisions.md` marks it DECIDED. |
 | "Start Free" with the setup fee out of sight | The fee beside the word "free", or no "free" at all (16 CFR Part 251). |
 | "24/7 Support" | Support hours as staffed, `{TBD}`. |
 | "Every review gets an instant AI reply" | "Every review gets a reply written for that review." |
@@ -53,6 +54,6 @@ Ask or describe; never assert a fact about the viewer ("Your reviews are stale")
 
 ## Historical and reputational material
 - Run 1 (2026-10-16) recommended two motions split by number of locations. Superseded by Run 2; do not repeat it.
-- The founder once considered $97 to $149/month. Rejected for the done-for-you offer; do not float it.
-- The live page still shows three tiers, a free trial, "24/7 Support", and held product items. Handle it: the page is what a buyer sees until it changes; do not copy its claims into new assets.
+- Run 2 recommended $197 a month plus $299 setup; the founder decided $149 a month per location, $1,490 a year, the $297 setup waived on the page (2026-12-18). Never quote the old figures.
+- The old pricing page showed three tiers, a free trial, "24/7 Support", and held product items. Its prices are DROPPED (2026-12-18); do not copy its claims or prices into new assets.
 - Competitor facts are dated 2026-10. Re-check before citing: NiceJob $75 to $125/month and a 14-day trial without a card; Jobber's review automation on the $199 Grow plan; Footbridge $249/month, no contract, 90-day money-back guarantee; Podium's "#1 converting AI Employee" is Podium's own claim.

@@ -29,7 +29,7 @@ Rempo writes and sends requests on a client's behalf, so it is a third party act
 
 **What it says.** A "free" offer must disclose its conditions clearly at the outset, close to the word "free".
 
-**For sales copy:** while the live 15-Day Free Trial stands, any "free" sits beside the $299 setup fee and when it is charged. If the paid start is DECIDED, no "free" anywhere except the scorecard and the Gap Report, which are free with an opt-in.
+**For sales copy:** the paid start is DECIDED with the prices (2026-12-18) and the 15-Day Free Trial is DROPPED, so no "free" anywhere except the scorecard and the Gap Report, which are free with an opt-in. The setup fee is "waived", never "free".
 
 ## 4. Texting: A2P 10DLC registration and consent
 

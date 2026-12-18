@@ -16,8 +16,8 @@ This repository is not application code. It is the governed context for everythi
 
 > [!IMPORTANT]
 > **Status on 2026-10-19: pre-launch for proof.** No customers, results, testimonials, or logos are on file, so the proof set is empty and closed.
-> The live pricing page (Starter $197/month plus $299 setup, Growth $297/month plus $499 setup, Pro "Call for price", 15-Day Free Trial) is what a buyer sees today.
-> The Run 2 offer (Review Engine at $197 per location plus $299 setup, a paid start with a 7-day process guarantee, and the add-on ladder) is **PLANNED** and waits for the founder's decision in [`ops/decisions.md`](ops/decisions.md).
+> **Pricing is DECIDED (founder, 2026-12-18): the VSL's prices are the ones that stay.** Done For You (the Review Engine), the one plan: $149 a month for each location on Google, or $1,490 for the year paid up front (10 months' price for 12); the one-time $297 setup fee waived for everyone who signs up on the page; the Google Profile Jumpstart, $197 once, two weeks; no long contract ([`ops/decisions.md`](ops/decisions.md)). The old pricing page (Starter, Growth, Pro, 15-Day Free Trial) and Engine software are DROPPED.
+> The 7-day process guarantee and the add-on prices are still **PLANNED**.
 > The funnel (VSL, page, checkout, scorecard) is specified, not built.
 
 ## Contents
@@ -328,7 +328,7 @@ mindmap
 | Job | Paste this | Loads | You get | Guardrail that matters most |
 |---|---|---|---|---|
 | VSL script | "Plan, then write, the Rempo VSL for the owner, following `templates/vsl-script.md` and `reference/vsl-funnel-engine.md`. Open with a hook from `ops/copy-bank.md`. Put every statistic on screen with its source and label every sample." | Router, `rules/`, funnel engine, `templates/vsl-script.md`, `examples/vsl-opening.md`, copy bank | A beat plan, then a spoken script with on-screen notes | Nothing PARTIAL or PLANNED shown working; "once your software is connected" stays in |
-| VSL page | "Draft the VSL page from `templates/vsl-page.md`: hero, what you do once and what we do, sample request and reply, price on one screen, FAQ, three calls to action. Label the offer `[OFFER PENDING]` until `ops/decisions.md` marks it DECIDED." | Router, `rules/`, `templates/vsl-page.md`, `examples/vsl-page-hero.md`, positioning, copy bank | Page copy, section by section | The offer line is PLANNED; the live page prices are the only prices a buyer may see today |
+| VSL page | "Draft the VSL page from `templates/vsl-page.md`: hero, what you do once and what we do, sample request and reply, price on one screen, FAQ, three calls to action. Use the decided offer line; label the guarantee `[OFFER PENDING]` until `ops/decisions.md` marks it DECIDED." | Router, `rules/`, `templates/vsl-page.md`, `examples/vsl-page-hero.md`, positioning, copy bank | Page copy, section by section | The offer line is PLANNED; the live page prices are the only prices a buyer may see today |
 | FAQ | "Answer the buyer's evaluation questions for the VSL page FAQ using `templates/faq.md` and `reference/objection-handling.md`. Where the ledger says not yet, say not yet." | `rules/`, `templates/faq.md`, `examples/faq-answers.md`, objection handling | Question and answer pairs | "Will you guarantee reviews or rankings?" is answered no, with the reason |
 | Meta ads | "Write three Meta ads for hook B ('Here's what your customer sees') following `templates/meta-ad.md`: primary text, headline, a 9:16 script of 15 to 30 seconds, on-screen text." | `rules/`, funnel engine, `templates/meta-ad.md`, `examples/meta-ads.md`, copy bank | An ad set ready for the media buyer | Ask or describe, never assert a fact about the viewer; the sample request is labeled |
 | Google Search ads | "Write a responsive search ad for solution terms such as 'review management for contractors', sending traffic to the VSL page, per `templates/search-ad.md`." | `rules/`, `templates/search-ad.md`, `examples/search-ads.md`, marketing campaigns | Headlines, descriptions, and keyword notes | Competitor names as keywords only, never in ad text |
@@ -457,23 +457,25 @@ xychart-beta
 
 On vectors 1 and 2 the tools lead, and the brain says so: NiceJob is easier to start, Podium is broader. The message competes where the buyer's effort is decided, vectors 3 and 4.
 
-### The offer ladder (PLANNED)
+### The offer ladder (the plan's prices DECIDED, the add-ons PLANNED)
 
-One funnel, two layers: the done-for-you service in front (orange), the product layer behind (violet). Prices are the Run 2 recommendation and are not live until the founder marks them DECIDED.
+One funnel, two layers: the done-for-you service in front (orange), the product layer behind (violet). The plan's prices are the founder's (2026-12-18, the VSL's); the add-on prices are the Run 2 recommendation, PLANNED.
 
 ```mermaid
 flowchart LR
     S0["0. Scorecard and Gap Report<br/>free, with opt-in"]
-    S1["1. Review Engine<br/>$197 per location per month<br/>plus $299 setup"]
+    S1["1. Review Engine (Done For You)<br/>$149 per location per month<br/>$297 setup, waived on the page"]
+    JS["Jumpstart<br/>$197 once, two weeks"]
     S2["2. GBP Tune-Up<br/>$197 one-time<br/>order bump"]
     S3["3. GBP Upkeep<br/>$97 per location per month<br/>one-click upsell"]
     S4["4. Website<br/>$1,497 plus $49 per month<br/>30-day review call"]
     S5["5. AI voice receptionist<br/>$97 per month<br/>when calls are missed"]
     S6["6. Other product add-ons<br/>only under the release rule"]
-    S7["7. Annual plan<br/>$1,970 per location per year<br/>offered at month 3"]
+    S7["7. Annual plan<br/>$1,490 per location per year<br/>10 months' price for 12"]
     ANC["Anchor: 3+ locations<br/>quoted on a call"]
 
     S0 --> S1 --> S2 --> S3 --> S4 --> S5 --> S6
+    JS -.-> S1
     S1 -.-> S7
     S1 -.-> ANC
 
@@ -482,22 +484,22 @@ flowchart LR
     classDef prod fill:#E9DDFF,stroke:#9B7BFF,color:#0A1A33
     classDef terms fill:#E7EBF1,stroke:#8296BC,color:#0A1A33
     class S0 free
-    class S1,S2,S3,S4 svc
+    class S1,S2,S3,S4,JS svc
     class S5,S6 prod
     class S7,ANC terms
 ```
 
-| | Live today (pricing page) | Recommended by Run 2 (PLANNED) |
+| | The old pricing page (DROPPED 2026-12-18) | Now |
 |---|---|---|
-| Plans | Starter $197/month plus $299 setup; Growth $297/month plus $499 setup; Pro "Call for price" | One plan card: Review Engine at $197 per location per month plus $299 setup |
-| Start | 15-Day Free Trial (the setup fee must sit beside the word "free") | Paid start: "First requests out within 7 days of your software connection, or your setup fee back. Month to month." Terms with counsel |
+| Plans | Starter $197/month plus $299 setup; Growth $297/month plus $499 setup; Pro "Call for price" | DECIDED: one plan, Done For You (the Review Engine), $149 per location per month, or $1,490 a year; the $297 setup waived on the page; the $197 two-week Jumpstart to see the work first |
+| Start | 15-Day Free Trial (the setup fee must sit beside the word "free") | DECIDED: a paid start with no long contract. The 7-day process guarantee is PLANNED: terms with counsel, and a new remedy, since the setup fee it refunded is waived |
 | Profile work | "Google Search Boost" inside Growth (name dropped) | GBP Tune-Up, $197 order bump; GBP Upkeep, $97/month upsell |
 | Website | Not offered | $1,497 build plus $49/month, scoped on a call |
 | Software features | Listed under Growth and Pro | AI voice receptionist first ($97/month); the rest HELD under the release rule |
 | Larger shops | "Call for price" | Three or more locations quoted per location on a call |
 | Support | "24/7 Support" (dropped, not staffed) | Support hours as staffed, `{TBD}` |
 
-**Why $197 and not $97 to $149.** Months of subscription revenue needed to recover the founder's $350 working CAC:
+**Why $149.** The founder's decision (2026-12-18), stated in the VSL; Run 2 had recommended $197. Months of subscription revenue needed to recover the founder's $350 working CAC:
 
 ```mermaid
 %%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#1A5CF0"}}}}%%
@@ -508,9 +510,9 @@ xychart-beta
     bar [3.6, 2.3, 1.8]
 ```
 
-Setup labor and the onboarding call cost the same at any price, and at $97 to $149 Rempo would sit at NiceJob's price ($75 to $125) while doing the work.
+Setup labor and the onboarding call cost the same at any price, so at $149 the delivery hours are the lever (the go-to-market build's model: about 25% gross margin at the planning hours).
 
-**ROI arithmetic for the buyer (never a promise).** On the $197 price, year one costs $2,663 with setup. One average plumbing job ($338, Angi) covers 1.7 months; one average HVAC repair ($350, Angi) covers 1.8 months. Breakeven is about 7.9 plumbing jobs a year.
+**ROI arithmetic for the buyer (never a promise).** At $149, year one costs $1,788, the setup fee waived on the page ($1,490 paid up front). One average plumbing job ($338, Angi) covers 2.3 months; one average HVAC repair ($350, Angi) covers 2.3 months. Breakeven is about 5.3 plumbing jobs a year.
 
 ### The 90-day experiment (recommended split, OPEN)
 
@@ -601,7 +603,7 @@ Full ledger: [`rules/feature-status.md`](rules/feature-status.md).
 |---|---|---|
 | **LIVE** | Offered on the live page or in delivery today; present tense allowed | Review requests by text and email; one follow-up; the personalized request; a reply written for each review; negative review alerts; dashboard and monthly report; recent reviews on the client's site; live page prices and the 15-Day Free Trial |
 | **PARTIAL** | Live, but part of it is unconfirmed; say only the confirmed part | The completed-job trigger from job software (which systems connect at launch is unconfirmed); a reply drafted inside the alert; the same request to every customer (product verification pending) |
-| **PLANNED** | Recommended or decided, not live; "coming soon" or omit | The Run 2 offer and per-location prices; the paid start and 7-day guarantee; GBP Tune-Up and GBP Upkeep as add-ons; the website build; the AI voice receptionist; the whole funnel, scorecard, and Gap Report |
+| **PLANNED** | Recommended or decided, not live; "coming soon" or omit | The 7-day guarantee (the prices themselves are DECIDED and live in the VSL); GBP Tune-Up and GBP Upkeep as add-ons; the website build; the AI voice receptionist; the whole funnel, scorecard, and Gap Report |
 | **HELD** | Product layer under the release rule; never sold or advertised | Unified inbox, booking calendars, pipeline and workflow, reactivation, chat, surveys, referral requests, listings sync, video testimonials |
 | **DROPPED** | Removed from every sales asset | "24/7 Support", "Google Search Boost", geotagging, posting sold as ranking, an auto-FAQ for Google search, a standalone social scheduler |
 
@@ -732,8 +734,8 @@ From [`ops/decisions.md`](ops/decisions.md). An open question recorded is a work
 
 | Open question | Owner | Until it closes |
 |---|---|---|
-| The Run 2 offer and prices | Founder | Live page prices only; drafts carry `[OFFER PENDING]` |
-| Paid start with the 7-day process guarantee | Founder and counsel | The free trial stays live, with the fee beside "free" |
+| The prices | Founder | Closed 2026-12-18: the VSL's prices, the ones that stay |
+| The 7-day process guarantee | Founder and counsel | Omitted; drafts that need it carry `[OFFER PENDING]` |
 | The hire and the $15,000 split | Founder | The recommendation stands as the plan of record for drafts |
 | Which job software connects at launch, and the fallback | Product | Name no system as supported |
 | Approval mode or automatic posting for replies | Product | No "instant", no "automatic" |

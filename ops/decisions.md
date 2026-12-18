@@ -4,6 +4,14 @@ What was decided and why, so settled strategy is not relitigated. Newest at the 
 
 ---
 
+## 2026-12-18 Pricing: the VSL's prices are decided, and they are the ones that stay (DECIDED, founder)
+Done For You (the Review Engine), the one plan: $149 a month for each location on Google, or $1,490 for the year paid up front (10 months' price for 12). The one-time $297 setup fee is waived for everyone who signs up on the page. The one-time option to see the work first, the Google Profile Jumpstart: $197 once, two weeks on the Google Business Profile (replies to past reviews that never got one, a review request to past customers), sold on the call. No long contract: the plan renews each month until it is cancelled, online or by email, and the service runs to the end of the month paid for. Three or more locations book a 15-minute call. Engine software (a run-it-yourself plan) is dropped. The old pricing page (Starter $197 plus $299 setup, Growth $297 plus $499, Pro, the 15-Day Free Trial) and Run 2's recommended $197 plus $299 setup are retired.
+
+The founder states these prices in the VSL ("What does it cost?", 7:39 to 8:35), and asked for a rule that they are the ones that stay. They win over every other price in this brain, its sources included, and in the go-to-market build. A new price needs the founder's word first, then the amendment procedure, here and in the landing page (`CLAUDE.md`, the checkout's `PRICING`) and the go-to-market build (`CLAUDE.md`, the pricing model, README item 8) together.
+
+**What this does not change:** the 7-day process guarantee stays PLANNED (its remedy, the setup fee back, no longer fits a waived fee); the add-on prices (GBP Tune-Up, GBP Upkeep, website, AI voice receptionist) stay PLANNED; Local Authority, for three or more locations, is quoted on a call. The claim rules hold: say "no long contract", never "month to month"; the setup fee is "waived", never "free".
+**Downstream:** the landing page and the Meta ads pages (both FAQs now answer "What does it cost?" with these prices; the checkout charges only them and never charges the setup fee online; owner: founder, done 2026-12-18); the go-to-market build and its walkthrough (rebuilt; done 2026-12-18); Stripe (the prices with the checkout's lookup keys must be these amounts, or the checkout leaves them out; owner: founder); any page still showing the old Starter/Growth/Pro prices (owner: founder).
+
 ## 2026-10 Channels for the first 90 days (DECIDED, Run 2)
 Meta ads (primary), Google Search ads (secondary), and nurture plus retargeting (the middle of the funnel). Cold email, LinkedIn outreach, and LinkedIn Ads are out.
 
@@ -68,7 +76,7 @@ The service is what the evidence supports, what competitors leave open, and what
 **What this does not change:** the AI voice receptionist is the first add-on, offered when call data shows missed calls.
 **Downstream:** `reference/offer-architecture.md`, `rules/feature-status.md` HELD items.
 
-## 2026-10 Recommended offer and pricing (OPEN, awaiting the founder)
+## 2026-10 Recommended offer and pricing (CLOSED 2026-12-18: the founder decided the VSL's prices, above; the add-on prices stay recommendations)
 Recommendation: one plan card, the Review Engine at $197 per location per month plus $299 setup; GBP Tune-Up $197 order bump; GBP Upkeep $97/month one-click upsell; website $1,497 plus $49/month on a call; AI voice receptionist $97/month; annual $1,970 per location at month 3; three or more locations quoted on a call; "24/7 Support" removed.
 
 Per location scored 8.9 of 10 as the value metric. $97 to $149 rejected for the done-for-you offer: payback at a $350 CAC is 3.6 months at $97 against 1.8 at $197.
@@ -76,7 +84,7 @@ Per location scored 8.9 of 10 as the value metric. $97 to $149 rejected for the 
 **What this does not change:** until DECIDED, the live page's prices are the only prices a buyer may be shown.
 **Downstream once DECIDED:** the live pricing page, every buy button, `rules/feature-status.md`.
 
-## 2026-10 Paid start with a 7-day process guarantee, replacing the free trial (OPEN, awaiting the founder and counsel)
+## 2026-10 Paid start with a 7-day process guarantee, replacing the free trial (paid start DECIDED 2026-12-18 with the prices, above; the guarantee OPEN, awaiting the founder and counsel)
 Recommendation: "First requests out within 7 days of your software connection, or your setup fee back. Month to month." The trial returns only if checkout conversion is the measured bottleneck.
 
 A trial means setup labor before payment, a "free" claim that needs the fee beside it (16 CFR Part 251), and texting registration that can use half the trial.

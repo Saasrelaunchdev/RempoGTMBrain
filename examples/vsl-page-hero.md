@@ -42,8 +42,9 @@ We don't remove reviews, write reviews, screen out unhappy customers, or reward 
 
 ## Price
 
-`[OFFER PENDING]`
-The price, setup fee, and guarantee go here, on one screen beside the button, once `../ops/decisions.md` marks the offer DECIDED. Until then this block stays empty in drafts. The live page's own plans are what a buyer sees today.
+$149 a month for each location on Google, or $1,490 for the year paid up front. The one-time $297 setup fee is waived when you sign up on this page. No long contract.
+
+The decided prices (2026-12-18), on one screen beside the button. `[OFFER PENDING]` for the guarantee, until `../ops/decisions.md` marks it DECIDED.
 
 [Get started]  ·  Book a 15-minute call  ·  Not ready? Take the scorecard
 

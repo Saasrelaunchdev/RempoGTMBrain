@@ -25,7 +25,8 @@ One ICP and one message, three readers. Never blend them in one asset.
 ## Non-negotiables (short version, full detail in rules/)
 - Claim the process, never a result. No promised reviews, ratings, rankings, calls, or jobs.
 - The proof set is empty. No customer counts, results, testimonials, quotes, or logos. Write `[PROOF POINT NEEDED]`.
-- The Run 2 offer ($197 per location, the 7-day guarantee, month to month, add-on prices) is PLANNED. Label drafts `[OFFER PENDING]` until `ops/decisions.md` marks it DECIDED.
+- Pricing is DECIDED (founder, 2026-12-18): the VSL's prices are the ones that stay, and they win over every other price here. The offer line: "$149 a month for each location on Google, or $1,490 for the year paid up front. The one-time $297 setup fee is waived when you sign up on this page. No long contract." The Jumpstart: $197 once, two weeks. Engine software and the old Starter/Growth/Pro page are DROPPED. Never quote another price; a new one needs the founder's word and the amendment procedure.
+- Still PLANNED: the 7-day guarantee and the add-on prices. Label drafts that need them `[OFFER PENDING]` until `ops/decisions.md` marks them DECIDED.
 - Name no job software as supported until the ledger confirms it.
 - Same request to every customer: no filtering, no incentives, no staff names, no suggested wording.
 - Every statistic carries its source in the same sentence. Samples are labeled.

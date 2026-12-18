@@ -12,8 +12,8 @@ Load first: `../reference/vsl-funnel-engine.md`, `../reference/value-proposition
 5. **The three pillars.** VP 1 done for you, VP 2 personal not templated, VP 3 proof you can see. Headline plus one body line each, from the copy bank. Status flag in line on anything PARTIAL or PLANNED.
 6. **What we don't do.** Remove reviews, filter unhappy customers, reward reviews, ask customers to name staff, promise rankings or review counts. One line on why: Google's rules and the FTC's.
 7. **Price block.** Price, setup fee, and guarantee on one screen, beside the buy button.
-   - If the offer is DECIDED: the offer line, verbatim.
-   - If not: `[OFFER PENDING]`. Do not fill it with Run 2 prices. Do not reuse "Start Free" without the setup fee beside it.
+   - The offer line, verbatim (DECIDED, 2026-12-18): "$149 a month for each location on Google, or $1,490 for the year paid up front. The one-time $297 setup fee is waived when you sign up on this page. No long contract."
+   - The guarantee only once it is DECIDED; until then `[OFFER PENDING]` in its place. Never another price, and no "Start Free"
 8. **FAQ.** From `faq.md`. Include the Level 2 question: "We already have reviews in Jobber."
 9. **Three calls to action, in this order.** Get started. Book a 15-minute call. Not ready? Take the scorecard.
 10. **Footer note.** Sources for every statistic on the page, dated.
@@ -26,7 +26,7 @@ Exit intent and deep scroll without a click offer the scorecard, never a discoun
 - Subhead: [what it is, who it is for]
 - Sample request image: [built with Rempo's own team, labeled]
 - Sample review and reply: [fictional, labeled]
-- Offer status: [DECIDED / OFFER PENDING]
+- Offer status: prices DECIDED (2026-12-18); guarantee [DECIDED / OFFER PENDING]
 
 ## Guardrails
 One audience. Every PLANNED item marked or omitted in the same sentence. No proof points (`[PROOF POINT NEEDED]` where proof would sit). Every statistic sourced in the sentence. Run `../rules/do-not-say.md`, `../rules/feature-status.md`, `../rules/glossary.md`, `../rules/writing-rules.md`, then `../ops/QA-checklist.md`.

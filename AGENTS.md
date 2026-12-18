@@ -19,7 +19,7 @@ In: Meta ads, Google Search ads, the VSL page and checkout, nurture email to opt
 The owner (ads, VSL, pages, calls); the office manager (onboarding, monthly report); the client's customers (review requests and replies).
 
 ## Non-negotiables
-Claim the process, never a result. The proof set is empty. The Run 2 offer is PLANNED: label drafts `[OFFER PENDING]`. Name no job software as supported until the ledger confirms it. Same request to every customer, no incentives, no staff names, no suggested wording. Statistics carry their source. No em dashes.
+Claim the process, never a result. The proof set is empty. Pricing is DECIDED (2026-12-18, the VSL's): Done For You $149 a month per location, $1,490 a year, the $297 setup waived on the page, the $197 two-week Jumpstart, no long contract; never quote another price. The guarantee and add-on prices are PLANNED: label drafts `[OFFER PENDING]`. Name no job software as supported until the ledger confirms it. Same request to every customer, no incentives, no staff names, no suggested wording. Statistics carry their source. No em dashes.
 
 ## Before shipping
 Run `ops/QA-checklist.md`. Prompts: `prompts/common-tasks.md`.

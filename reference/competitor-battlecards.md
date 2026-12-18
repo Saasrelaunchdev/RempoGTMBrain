@@ -28,7 +28,7 @@ Each card leads with the rival's real strength. That is what makes it credible i
 - **How we win:** one job done well, a published price, bought online. Check the buyer's contract terms before suggesting a switch.
 - **Say out loud:**
   1. "Podium does a lot. If you only want your reviews handled, you're paying for the rest."
-  2. "Our price is on the page. You don't need a demo to buy." (once the offer is DECIDED, add "month to month")
+  2. "Our price is on the page. You don't need a demo to buy." (the offer is DECIDED: add "No long contract.")
   3. "If you're under contract, finish it. We'll be here."
 
 ## Footbridge Media

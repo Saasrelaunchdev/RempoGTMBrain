@@ -9,7 +9,7 @@ When a decision changes a claim, grep this file for the old phrasing first.
 ## Core claim and promise
 - Rempo runs your Google reviews for you. Every job asked, every review answered.
 - Every customer asked, every review answered, and you never have to run it.
-- Connected to the job software you already use, live within a week, month to month. `[PLANNED]` for "live within a week" and "month to month".
+- Connected to the job software you already use, live within a week, no long contract. `[PLANNED]` for "live within a week".
 
 ## Reframes
 - Not another review tool you have to run.
@@ -59,8 +59,10 @@ When a decision changes a claim, grep this file for the old phrasing first.
 - Each new review gets a reply that mentions what the customer said, in your shop's voice. Happy customers get thanked; unhappy ones, a calm answer.
 - Screening out unhappy customers, rewarding reviews, or scripting what customers write breaks Google's rules. We ask everyone the same honest question.
 
-## The offer line `[PLANNED]`
-$197 a month per location, $299 setup. First requests out within 7 days of your software connection, or your setup fee back. Month to month.
+## The offer line (DECIDED, founder, 2026-12-18: the VSL's prices)
+$149 a month for each location on Google, or $1,490 for the year paid up front. The one-time $297 setup fee is waived when you sign up on this page. No long contract.
+
+The guarantee ("First requests out within 7 days of your software connection") stays out until it is DECIDED: its remedy, the setup fee back, no longer fits a waived fee.
 
 ## Scorecard result messages
 - **Steady engine (0-39):** You ask consistently, and your answers show it. The next gains are in replying to every review and putting your best ones to work on your site and profile.

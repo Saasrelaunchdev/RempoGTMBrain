@@ -11,7 +11,7 @@ Answer each question in two to four sentences. Plain, honest, and specific. Wher
 2. **What do I have to do?** The four things, once: software connection, Google profile access, a team photo, texting details.
 3. **What does the setup fee pay for?** The connection, the messages, the photo request, texting registration, and the first week of checks.
 4. **When do requests start?** Email can start once the connection is made; texts once carrier registration clears (about a week, vendor estimate). The 7-day guarantee only if DECIDED.
-5. **Can I cancel?** Only the terms that are live. Month to month is PLANNED; omit until DECIDED.
+5. **Can I cancel?** Yes: no long contract. It renews each month until you cancel, online or by email, and the service runs to the end of the month you paid for (DECIDED, 2026-12-18). Never "month to month".
 6. **Will texts annoy my customers?** One request and one reminder per completed job. Customers can opt out.
 7. **Is this allowed by Google?** Yes, as Rempo runs it: every customer gets the same request, no rewards, no filtering, no asking to name staff. Link Google's policy.
 8. **We already have reviews in Jobber.** The switch sends requests; nobody runs it. Rempo runs the program: requests, a reminder, a reply written for each review, a monthly report. Avoiding double requests: `{DEFERRED: product}`.

@@ -1,6 +1,6 @@
 # Rempo GTM
 
-> The go-to-market brain for Rempo, a done-for-you Google review service for owner-led home-service shops (HVAC and plumbing first), sold online through one self-serve VSL funnel with two sales bumpers, the service in front and product add-ons behind. Built 2026-10-19 from the gtm-builder Run 2. Pre-launch: the proof set is empty and the Run 2 offer is PLANNED. This file indexes the repository for AI agents. Start with the master context, then the rules, then task-specific references.
+> The go-to-market brain for Rempo, a done-for-you Google review service for owner-led home-service shops (HVAC and plumbing first), sold online through one self-serve VSL funnel with two sales bumpers, the service in front and product add-ons behind. Built 2026-10-19 from the gtm-builder Run 2. Pre-launch: the proof set is empty. Pricing is DECIDED (2026-12-18, the VSL's): $149 a month per location, $1,490 a year, the $297 setup waived on the page, the $197 Jumpstart. This file indexes the repository for AI agents. Start with the master context, then the rules, then task-specific references.
 
 ## Source of truth
 - [Master GTM context](context/Rempo_GTM_Master_Context.md): strategy, ICP, positioning, offer, funnel, campaigns, cheatsheet.

@@ -1,23 +1,23 @@
 # Pricing and packaging
 
-Load for: any price, plan, trial, guarantee, or ROI question, and what may be stated to a buyer today. Distills: Phase 9, `dashboards/09-pricing-packaging.md`, and the live pricing page (`sources/raw/founder/pricing-page.md`, 2026-10-16).
+Load for: any price, plan, trial, guarantee, or ROI question, and what may be stated to a buyer today. Distills: the founder's decision of 2026-12-18 (the VSL's prices), Phase 9, `dashboards/09-pricing-packaging.md`, and the old pricing page (`sources/raw/founder/pricing-page.md`, 2026-10-16, now replaced).
 
 ## What may be stated today
 
-Only the live page's prices, with the setup fee beside any "free". The Run 2 ladder is PLANNED and awaits the founder ([`ops/decisions.md`](../ops/decisions.md)). Drafts that carry it are labeled `[OFFER PENDING]`.
+**The decided prices (founder, 2026-12-18), the ones the founder states in the VSL, and the ones that stay** ([`ops/decisions.md`](../ops/decisions.md)). They win over every other price in this brain, its sources included.
 
-## Live page against the recommended ladder
+| | DECIDED (2026-12-18) |
+|---|---|
+| The one monthly plan | Done For You (the Review Engine): $149 a month for each location on Google |
+| The year up front | $1,490 for the year, 10 months' price for 12 |
+| Setup | The one-time $297 setup fee, waived for everyone who signs up on the page |
+| See the work first | The Google Profile Jumpstart: $197 once, two weeks on the Google Business Profile (replies to past reviews that never got one, a review request to past customers). Sold on the call |
+| Contract | No long contract: renews each month until cancelled, online or by email; the service runs to the end of the month paid for, with no charge after. Say "no long contract" |
+| Three or more locations | Book a 15-minute call, quoted per location |
+| Engine software | DROPPED: no run-it-yourself software plan |
+| The old pricing page | DROPPED: Starter $197/month plus $299 setup, Growth $297/month plus $499 setup, Pro "Call for price", the 15-Day Free Trial. Never quote it |
 
-| | LIVE today | PLANNED (Run 2 recommendation) |
-|---|---|---|
-| Structure | Three tiers: Starter, Growth, Pro | One plan card plus add-ons offered in funnel order |
-| Core price | Starter $197/month plus $299 setup | Review Engine $197 per location per month plus $299 setup |
-| Second tier | Growth $297/month plus $499 setup | Its social posts and widget join the Review Engine; the rest moves to add-ons or Hold |
-| Top tier | Pro "Call for price" | "Three or more locations? Book a call", quoted per location |
-| Start | 15-Day Free Trial, "Start Free" | Paid start with a 7-day process guarantee (OPEN) |
-| Support | "24/7 Support" | Hours as staffed, `{TBD}`; "24/7" removed |
-| Profile work | "Google Search Boost" inside Growth | GBP Tune-Up, $197 one-time order bump |
-| Annual | Not offered | $1,970 per location per year, setup waived, offered at month 3 |
+Still PLANNED, so omit or label `[OFFER PENDING]`: the 7-day process guarantee (its remedy, the setup fee back, no longer fits a waived fee) and the add-on prices below.
 
 ## Value metric: per location
 
@@ -39,28 +39,28 @@ Only the live page's prices, with the setup fee beside any "free". The Run 2 lad
 | AI voice receptionist | $97/month, setup `{TBD}` | When call data shows missed calls | $29 to $99/month for software receptionists | Set up and tuned by Rempo; outbound AI calls need a consent design |
 | Other product items | Priced when first requested | Held | Mostly included free in other platforms | Support load before revenue |
 
-## Setup fee and the start (PLANNED)
+## Setup fee and the start (DECIDED)
 
-$299 on month to month, charged at purchase: it pays for setup labor and filters buyers who are not ready. Waived on annual. Refunded if first requests are not out within 7 days of the software connection; the clock starts at connection because the connection depends on the client.
+The $297 setup fee is waived for everyone who signs up on the page: online it is never charged, and the checkout shows it crossed out. Its labor (setup hours, the onboarding call, texting registration) is carried by the monthly price. No free trial, and no commitment asked in exchange.
 
 ## ROI anchors (arithmetic for the buyer to check, never a promise of jobs)
 
-- **Year-one cost:** Review Engine $2,663 ($2,364 plus $299 setup); with GBP Upkeep $3,827.
-- **One job covers:** a $338 plumbing job (Angi) covers 1.7 months of the Review Engine; a $350 HVAC repair (Angi) covers 1.8. With Upkeep: 1.1 and 1.2.
-- **Breakeven:** about 7.9 plumbing jobs or 7.6 HVAC repairs a year in year one; one extra average job about every 6.6 weeks.
-- **Asking by hand:** 3 office hours a week costs about $2,850 a year at the BLS median receptionist wage ($18.27/hour, May 2025).
+- **Year-one cost:** Done For You $1,788 ($149 × 12, the setup fee waived on the page); $1,490 paid up front; with GBP Upkeep $2,952.
+- **One job covers:** a $338 plumbing job (Angi) covers 2.3 months of Done For You; a $350 HVAC repair (Angi) covers 2.3. With Upkeep: 1.4 and 1.4.
+- **Breakeven:** about 5.3 plumbing jobs or 5.1 HVAC repairs a year; one extra average job about every 10 weeks.
+- **Asking by hand:** 3 office hours a week costs about $2,850 a year at the BLS median receptionist wage ($18.27/hour, May 2025), more than a year of Done For You.
 - **Alternatives:** Podium about $399/month (third-party, annual terms); done-for-you review services $500 to $2,500/month (agency guides); NiceJob $75 to $125/month, cheaper because the owner runs it. Say that plainly.
 
-Approved message: "One average plumbing job covers more than a month and a half." Breakeven arithmetic on the buyer's own ticket size, never a promise of new jobs.
+Approved message: "One average plumbing job covers more than two months." Breakeven arithmetic on the buyer's own ticket size, never a promise of new jobs.
 
-## Funnel economics (planning scenario, PLANNED offer)
+## Funnel economics (planning scenario, decided prices)
 
 | Line | Value |
 |---|---|
-| Cash per buyer at purchase | $574 ($197 + $299 + 30% bump take × $197 + 20% upsell take × $97) |
-| Monthly recurring per buyer | $216 |
-| Payback on the $350 working CAC | 1.8 months front-end only; 1.6 with the planning upsell rate |
-| Life value per location at 3% to 5% monthly churn | $3,940 to $6,567 (mid $4,925); with Upkeep $5,880 to $9,800 |
-| Gross margin, cost to serve | `{TBD}` until the time log and invoices exist |
+| Cash per buyer at purchase | $227 ($149 + $0 setup, waived + 30% bump take × $197 + 20% upsell take × $97) |
+| Monthly recurring per buyer | $168 |
+| Payback on the $350 working CAC | 2.3 months front-end only, on revenue; 2.1 with the planning upsell rate |
+| Life value per location at 3% to 5% monthly churn | $2,980 to $4,967 (mid $3,725); with Upkeep $4,920 to $8,200 |
+| Gross margin, cost to serve | About 25% at the go-to-market build's planning hours (about $107 a location a month to serve; Phase 14); measured once the time log and invoices exist |
 
 Take rates are vendor benchmarks (order bumps 15% to 40%, upsells 10% to 25%), to be replaced by Rempo's own in the [90-day experiment](experiment-90-day.md).

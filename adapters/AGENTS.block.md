@@ -12,7 +12,7 @@ Before any customer-facing writing, including strings in code, page copy, emails
 
 One ICP, one message. Ads, the VSL, and pages speak to the owner of a home-service shop; onboarding speaks to the office manager; delivery copy speaks to the client's customers.
 
-Non-negotiables: claim the process, never a result (no promised reviews, ratings, or rankings); the proof set is empty, so no numbers, customers, or quotes that are not in the brain; nothing PLANNED or HELD in the present tense, including the Run 2 offer; same review request to every customer, no incentives, no staff names, no suggested wording; no em dashes.
+Non-negotiables: claim the process, never a result (no promised reviews, ratings, or rankings); the proof set is empty, so no numbers, customers, or quotes that are not in the brain; nothing PLANNED or HELD in the present tense (the guarantee, the add-on prices); the prices are DECIDED (2026-12-18, the VSL's: $149 a month per location, $1,490 a year, the $297 setup waived on the page, the $197 Jumpstart) and no other price is ever quoted; same review request to every customer, no incentives, no staff names, no suggested wording; no em dashes.
 
 For funnel work, load `../RempoGTMBrain/reference/vsl-funnel-engine.md`. Run `../RempoGTMBrain/ops/QA-checklist.md` against every draft before returning it. New market input goes to `../RempoGTMBrain/ops/signal-log.md`, not into the copy.
 <!-- gtm-brain:end -->

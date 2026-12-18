@@ -28,7 +28,7 @@ That's the part we run for you. Here's exactly how it works.
 
 What we don't do: remove reviews, screen out unhappy customers, reward reviews, or promise you a number of reviews or a ranking. We ask everyone the same honest question, the way Google's rules require.
 
-`[OFFER PENDING]` Price, setup fee, and guarantee go here once the offer is DECIDED.
+$149 a month for each location on Google, or $1,490 for the year paid up front. The one-time $297 setup fee is waived when you sign up on this page. No long contract. `[OFFER PENDING]` for the guarantee, until it is DECIDED.
 
 If you'd like to see it running, the video takes a few minutes:
 

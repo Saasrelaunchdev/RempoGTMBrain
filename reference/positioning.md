@@ -20,7 +20,7 @@ Load for: what Rempo leads on, the core claim, and the statements against each k
 
 **Rempo runs your Google reviews for you. Every job asked, every review answered.**
 
-Supporting line for the VSL and checkout: connected to the job software you already use, live within a week, month to month. ("Live within a week" and "month to month" are PLANNED; see [`rules/feature-status.md`](../rules/feature-status.md).)
+Supporting line for the VSL and checkout: connected to the job software you already use, live within a week, no long contract. ("Live within a week" is PLANNED; "no long contract" is DECIDED, 2026-12-18; see [`rules/feature-status.md`](../rules/feature-status.md).)
 
 ## Positioning statements
 

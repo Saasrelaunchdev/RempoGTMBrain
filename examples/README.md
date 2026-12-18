@@ -16,7 +16,7 @@ None is approved yet. No asset in this GTM has shipped, so every example is a dr
 | [abandoned-checkout-email-1.md](abandoned-checkout-email-1.md) | Abandoned checkout email 1, the live test | `../templates/nurture-email.md` | DRAFT, pending founder approval |
 
 ## Rules every example follows
-- Nothing PLANNED is stated as live: the Run 2 offer, the 7-day guarantee, month to month, and named supported job software all appear as `[OFFER PENDING]` or are left out.
+- Nothing PLANNED is stated as live: the 7-day guarantee, "month to month", and named supported job software appear as `[OFFER PENDING]` or are left out. Prices are only the decided ones (2026-12-18, the VSL's).
 - No proof points; `[PROOF POINT NEEDED]` where proof would sit.
 - Every statistic carries its source in the sentence.
 - Samples are labeled, with fictional shop and customer names.

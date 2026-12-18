@@ -9,7 +9,7 @@ Recorded by the founder; edited by a freelancer; outline by the research strateg
 - Hook in use: [A done for you / B here's what your customer sees / C every review answered]
 - One-sentence takeaway: [what the owner should believe at the end]
 - Sample assets ready: [the personalized request built with Rempo's own team; a reply to a sample review]
-- Offer status: [DECIDED or `[OFFER PENDING]` from `../ops/decisions.md`]
+- Offer status: prices DECIDED (2026-12-18); the guarantee `[OFFER PENDING]` until `../ops/decisions.md` marks it DECIDED
 - Statistics used, each with its source: [max three]
 
 ## Phase 2, write (for the ear)
@@ -19,7 +19,7 @@ Recorded by the founder; edited by a freelancer; outline by the research strateg
 4. **Show it (to 3:00).** The personalized request arriving on a phone, labeled "sample". A reply to a sample review, labeled "sample". No claimed lift.
 5. **What you do once (to 3:45).** Connect your job software, give Google profile access, send a team photo, approve the texting details. Then: "That's it. We do the rest."
 6. **What it is not (to 4:15).** We don't remove reviews, filter customers, offer rewards for reviews, or promise rankings. Say why: Google's rules.
-7. **The offer (to 5:30).** Price, setup fee, and guarantee only as `../rules/feature-status.md` allows. If the offer is not DECIDED, read `[OFFER PENDING]` in the draft and stop there.
+7. **The offer (to 5:30).** The decided prices ($149 a month per location, $1,490 a year, the $297 setup waived on the page, the $197 Jumpstart, no long contract); the guarantee only as `../rules/feature-status.md` allows. If it is not DECIDED, read `[OFFER PENDING]` in the draft and stop there.
 8. **Three choices (to the end).** Get started. Or book a 15-minute call. Or not ready: take the scorecard. Same order every time.
 
 Mark pauses and on-screen notes inline: [pause], [on screen: sample request], [on screen: source].

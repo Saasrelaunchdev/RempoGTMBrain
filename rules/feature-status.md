@@ -2,7 +2,7 @@
 
 Governs what can be promised. Update this file the moment status changes, before any copy follows. Rempo is service-dominated, so this ledger tracks services and offer terms as well as features.
 Legend: LIVE (offered on the live pricing page or in delivery today, present tense allowed), PARTIAL (live, part unconfirmed; say only the confirmed part), PLANNED (recommended or decided, not live; "coming soon" or omit), HELD (product layer under the release rule; never sold or advertised), DROPPED (removed from every sales asset).
-last_reviewed: 2026-10-19
+last_reviewed: 2026-12-18
 
 ## Review Engine (the core service)
 - Review requests by text and email: LIVE.
@@ -19,13 +19,13 @@ last_reviewed: 2026-10-19
 - Same request to every customer, no filtering, no incentives, no staff naming: PARTIAL. True of how Rempo sets up requests; product verification pending (requirement 5 in `reference/product-requirements.md`).
 
 ## Offer and terms
-- Starter $197/month plus $299 setup, Growth $297/month plus $499 setup, Pro "Call for price": LIVE.
-- 15-Day Free Trial with a setup fee: LIVE. Any "free" must carry the fee beside it.
-- Review Engine at $197 per location plus $299 setup, one plan card: PLANNED.
-- Paid start with the 7-day process guarantee: PLANNED. Terms with counsel.
-- Month to month, no contract: PLANNED. Omit until confirmed.
-- Annual plan at $1,970 per location, setup credited: PLANNED.
-- Three or more locations quoted on a call: PLANNED (replaces "Call for price").
+- The decided prices (founder, 2026-12-18), the VSL's, the ones that stay: Done For You (the Review Engine), the one plan, at $149 a month for each location on Google, or $1,490 for the year paid up front (10 months' price for 12); the one-time $297 setup fee, waived for everyone who signs up on the page: LIVE in the VSL. The online checkout (rempo.io/start) charges only these prices once the business opens it.
+- No long contract (renews each month until cancelled, online or by email; the service runs to the end of the month paid for): LIVE in the VSL. Say "no long contract", never "month to month".
+- Google Profile Jumpstart, $197 once, two weeks on the Google Business Profile (replies to past reviews that never got one, a review request to past customers): LIVE in the VSL, sold on the call.
+- Engine software, a run-it-yourself software plan proposed in the gtm-builder offer ladder: DROPPED (2026-12-18).
+- The old pricing page (Starter $197/month plus $299 setup, Growth $297/month plus $499 setup, Pro "Call for price", the 15-Day Free Trial): DROPPED (2026-12-18), replaced by the decided prices. Never quote it.
+- Paid start with the 7-day process guarantee: PLANNED. Terms with counsel; its remedy (the setup fee back) no longer fits a waived fee.
+- Three or more locations quoted on a call: LIVE in the VSL ("book a 15-minute call").
 - "24/7 Support": DROPPED. Still on the live page; removal tracked in `ops/decisions.md`.
 
 ## Profile and website services

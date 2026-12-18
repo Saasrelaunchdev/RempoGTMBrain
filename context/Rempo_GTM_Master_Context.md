@@ -3,9 +3,9 @@ title: Rempo Go-To-Market Master Context
 project: Rempo
 type: gtm_context_file
 purpose: Single source of truth for any AI agent executing Rempo go-to-market work.
-version: 1.0
-last_updated: 2026-10-19
-status_notes: Pre-launch for proof. No customers, results, testimonials, or logos are on file, so the proof set is empty. The live pricing page (Starter $197 plus $299 setup, Growth $297 plus $499 setup, Pro call for price, 15-Day Free Trial) is what a buyer sees today. The Run 2 offer (Review Engine at $197 per location plus $299 setup, paid start with a 7-day process guarantee, GBP Tune-Up, GBP Upkeep, website, AI voice receptionist) is RECOMMENDED and awaits the founder's decision; never present it as live. Which job software connects at launch is unconfirmed. The funnel (VSL, page, checkout, scorecard) is specified, not built.
+version: 1.1
+last_updated: 2026-12-18
+status_notes: Pre-launch for proof. No customers, results, testimonials, or logos are on file, so the proof set is empty. Pricing is DECIDED (founder, 2026-12-18): the prices the founder states in the VSL are the ones that stay. Done For You (the Review Engine), the one plan, $149 a month per location, or $1,490 for the year; the one-time $297 setup fee waived for everyone who signs up on the page; the Google Profile Jumpstart, $197 once, two weeks; no long contract. The old pricing page (Starter, Growth, Pro, 15-Day Free Trial) and Engine software are DROPPED. The 7-day process guarantee and the add-ons (GBP Tune-Up, GBP Upkeep, website, AI voice receptionist) are still RECOMMENDED; never present them as live. Which job software connects at launch is unconfirmed.
 canonical_vocabulary: Rempo, Review Engine, GBP Tune-Up, GBP Upkeep, Review Engine Scorecard, Google Review Gap Report, personalized request, job software, setup fee, process guarantee, offer line, location, owner, office manager, client, customer, done for you, home-service
 ---
 
@@ -65,7 +65,7 @@ If you are an AI agent, read the next section first. It tells you how to use eve
 | Personalized request | A review request showing the shop's team photo with the customer's first name. Never "hyperpersonalized". |
 | Job software | Buyer-facing name for the CRM or field-service software (Jobber, Housecall Pro, ServiceTitan). |
 | Client and customer | Client: the shop that pays Rempo. Customer: the client's customer, who is asked for a review. Never blur them. |
-| Offer line | "$197 a month per location, $299 setup. First requests out within 7 days of your software connection, or your setup fee back. Month to month." PLANNED. |
+| Offer line | "$149 a month for each location on Google, or $1,490 for the year paid up front. The one-time $297 setup fee is waived when you sign up on this page. No long contract." DECIDED (founder, 2026-12-18): the VSL's prices. The guarantee stays out until DECIDED. |
 
 Full list and banned near-synonyms: `rules/glossary.md`.
 
@@ -88,10 +88,10 @@ Legend: LIVE = offered on the live pricing page or in delivery today, claimable 
 - Done-for-you setup (software connection, Google access, messages, team photo, texting registration): LIVE, paid by the setup fee.
 
 ### Offer and terms
-- Live page: Starter $197/month plus $299 setup; Growth $297/month plus $499 setup; Pro "Call for price"; 15-Day Free Trial; "Start Free" and "Book a Demo" buttons: LIVE.
-- Run 2 offer ladder, per-location pricing, one plan card, add-on prices, annual plan: PLANNED.
-- Paid start with the 7-day process guarantee, replacing the free trial: PLANNED. Terms with counsel.
-- Month to month, no contract: PLANNED as part of the offer line. Omit until confirmed.
+- The decided prices (founder, 2026-12-18), the VSL's: Done For You $149 a month per location, or $1,490 for the year (10 months' price for 12); the $297 setup fee waived for everyone who signs up on the page; the Google Profile Jumpstart, $197 once, two weeks; no long contract; three or more locations on a call: LIVE in the VSL.
+- The old pricing page (Starter $197 plus $299 setup, Growth $297 plus $499, Pro "Call for price", 15-Day Free Trial, "Start Free"): DROPPED. Engine software: DROPPED.
+- Add-on prices: PLANNED.
+- Paid start with the 7-day process guarantee: PLANNED. Terms with counsel; its remedy (the setup fee back) no longer fits a waived fee.
 - "24/7 Support": DROPPED. Still on the live page; removal is a downstream item.
 
 ### Profile, website, and product add-ons
@@ -132,7 +132,7 @@ Standalone, with notes: `rules/feature-status.md`.
 | "Start Free" next to a setup fee, with the fee hidden | The fee stated beside the word "free", or no "free" at all. |
 | "24/7 Support" | Support hours as actually staffed, `{TBD}`. |
 | "Reputation management" alone | Name what is included, and say Rempo does not remove reviews. |
-| Run 2 prices or the guarantee as if live | Omit, or label the draft `[OFFER PENDING]` until the decision log marks the offer DECIDED. |
+| A price other than the decided ones, or the guarantee as if live | The decided prices only (`ops/decisions.md`, 2026-12-18). The guarantee: omit, or label the draft `[OFFER PENDING]` until it is DECIDED. |
 
 Superlative scoping, competitor facts, and channel-specific bans: `rules/do-not-say.md`.
 
@@ -267,27 +267,28 @@ Every "social proof" headline and supporting proof point is `{TBD}`. Each copy d
 
 ## 11. Offer architecture and pricing
 
-**Today (LIVE):** Starter $197/month plus $299 setup; Growth $297/month plus $499 setup; Pro "Call for price"; 15-Day Free Trial.
+**Decided (founder, 2026-12-18), the VSL's prices, the ones that stay:** Done For You (the Review Engine), the one plan, $149 a month per location, or $1,490 for the year (10 months' price for 12); the one-time $297 setup fee waived for everyone who signs up on the page; the Google Profile Jumpstart, $197 once, two weeks; no long contract; three or more locations quoted on a call. The old pricing page (Starter, Growth, Pro, 15-Day Free Trial) and Engine software are DROPPED.
 
-**Recommended (PLANNED, awaiting the founder):** one plan card, priced per location, with add-ons offered in funnel order.
+**Around it (add-ons PLANNED):** one plan card, priced per location, with add-ons offered in funnel order.
 
 | Step | Offer | Layer | When it is offered | Price |
 |---|---|---|---|---|
 | 0 | Review Engine Scorecard and Gap Report | Free | Ads, VSL page exit, search | Free, with opt-in |
-| 1 | Review Engine | Service | VSL page, checkout | $197/location/month plus $299 setup |
+| 1 | Review Engine (Done For You) | Service | VSL page, checkout | $149/location/month, or $1,490 a year; the $297 setup waived on the page (DECIDED) |
+| 1b | Google Profile Jumpstart | Service | The VSL's "Want to see our work first?", on the call | $197 once, two weeks (DECIDED) |
 | 2 | GBP Tune-Up | Service | Order bump at checkout | $197 one-time |
 | 3 | GBP Upkeep | Service | One-click upsell after payment | $97/location/month |
 | 4 | Website | Service | 30-day review, after a site check | $1,497 plus $49/month |
 | 5 | AI voice receptionist | Product | When call data shows missed calls | $97/month, setup `{TBD}` |
 | 6 | Other product add-ons | Product | Only under the release rule | Priced when released |
-| 7 | Annual plan | Terms | Month 3 | $1,970/location/year, setup credited |
+| 7 | Annual plan | Terms | Checkout, and month 3 | $1,490/location/year, 10 months' price for 12 (DECIDED) |
 | Anchor | Three or more locations | Service | "Book a call" bumper | Quoted per location |
 
-**Why per location:** each location is its own profile, photo, setup, and request stream, and it grows with the customer (value metric score 8.9 of 10). **Why not $97 to $149:** at a $350 CAC, payback is 3.6 months at $97 against 1.8 at $197, and setup labor costs the same at any price.
+**Why per location:** each location is its own profile, photo, setup, and request stream, and it grows with the customer (value metric score 8.9 of 10). **Why $149:** the founder's decision (2026-12-18), stated in the VSL. At a $350 CAC, revenue recovers it in about 2.3 months; at the planning cost to serve (about $107 a location a month) the service earns about 25%, so delivery hours, not the price, are the lever (go-to-market build, Phase 14).
 
 **Release rule for a held product item,** all five true: asked for by at least two paying clients unprompted; visible in their own data; delivered done-for-you; a support playbook exists with a time cap; priced as an add-on to the service.
 
-**ROI anchors (arithmetic for the buyer, never a promise).** Year-one cost of the Review Engine: $2,663. One average plumbing job ($338) covers 1.7 months; one HVAC repair ($350) covers 1.8 months. Breakeven: about 7.9 plumbing jobs a year. Funnel planning numbers: $574 cash per buyer at purchase, $216 monthly recurring per buyer, CAC payback 1.8 months front-end only.
+**ROI anchors (arithmetic for the buyer, never a promise).** Year-one cost of Done For You: $1,788 (the setup fee waived on the page); $1,490 paid up front. One average plumbing job ($338) covers 2.3 months; one HVAC repair ($350) covers 2.3 months. Breakeven: about 5.3 plumbing jobs a year. Funnel planning numbers: $227 cash per buyer at purchase, $168 monthly recurring per buyer, CAC payback 2.3 months front-end only.
 
 ---
 
@@ -304,7 +305,7 @@ Rempo can lead the review category for busy home-service owners by competing on 
 
 **The two objections that matter most:**
 - "We already have reviews in Jobber." The switch sends requests; nobody owns it. Rempo runs the program: every job asked, a reminder, a reply written for each review, and a monthly report.
-- "Why pay $197 when NiceJob is $75?" NiceJob is a tool you run. Rempo is a service that runs. If you want to run it yourself, a tool is cheaper, and we say so.
+- "Why pay $149 when NiceJob is $75?" NiceJob is a tool you run. Rempo is a service that runs. If you want to run it yourself, a tool is cheaper, and we say so.
 
 ---
 
@@ -324,7 +325,7 @@ Self-serve first: a buyer can go from an ad to a paid account without speaking t
 | 8. Account upsells | 30-day review with profile, site, and call data | Website; receptionist if missed calls show | |
 | Side loop | Scorecard, Gap Report, four-email nurture, monthly email | "See it run for you"; "Book a call" | |
 
-**Why a paid start instead of the free trial (PLANNED).** The trial means setup labor before payment, a "free" claim that needs the fee beside it (FTC, 16 CFR Part 251), and texting registration that can use half the trial. The trial returns only if checkout conversion is the measured bottleneck.
+**Why a paid start instead of the free trial (DECIDED with the prices, 2026-12-18; the setup fee is waived on the page).** The trial means setup labor before payment, a "free" claim that needs the fee beside it (FTC, 16 CFR Part 251), and texting registration that can use half the trial. The trial returns only if checkout conversion is the measured bottleneck.
 
 **Critical success factors:** days to first request; the software connection; the office manager's first week (nothing new to do); a monthly report that makes invisible work visible.
 
@@ -353,7 +354,7 @@ Self-serve first: a buyer can go from an ad to a paid account without speaking t
 ## 15. Quick-reference execution cheatsheet
 
 - **One-line positioning:** Rempo runs your Google reviews for you. Every job asked, every review answered.
-- **Supporting line:** Connected to the job software you already use, live within a week, month to month (the last two PLANNED).
+- **Supporting line:** Connected to the job software you already use, live within a week, no long contract ("live within a week" PLANNED).
 - **Brand promise:** Every customer asked, every review answered, and you never have to run it.
 - **Flagship differentiator:** done for you, from the client's own job data.
 - **The picture:** the personalized request on a phone. Never a claimed lift.

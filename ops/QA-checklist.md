@@ -19,7 +19,7 @@ Go through this list against the draft. If any item fails, fix it before shippin
 - [ ] No lift claimed for personalized requests.
 - [ ] No customer count, result, testimonial, quote, logo, or case study; `[PROOF POINT NEEDED]` where proof would go.
 - [ ] Every capability checked against `rules/feature-status.md`; nothing PARTIAL stated beyond its confirmed part; nothing PLANNED or HELD in the present tense.
-- [ ] No Run 2 price, guarantee, or "month to month" unless `ops/decisions.md` marks the offer DECIDED; otherwise the draft is labeled `[OFFER PENDING]`.
+- [ ] Prices only as decided (2026-12-18, the VSL's): $149 a month per location, $1,490 a year, the $297 setup waived on the page, the $197 two-week Jumpstart, no long contract. No other price (no Starter/Growth/Pro, no $197 plan, no Engine software). No guarantee or "month to month" unless `ops/decisions.md` marks it DECIDED; otherwise `[OFFER PENDING]`.
 - [ ] No job software named as supported unless the ledger confirms it.
 - [ ] Any "free" has the setup fee beside it.
 - [ ] No "24/7 Support", "Google Search Boost", "geotag", "autopilot", "instant", or "AI employee".
